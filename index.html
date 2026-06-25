@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>★★★ RODRIGO APRESENTADOR PORTAL OFICIAL ★★★</title>
+    <!-- Fontes nostálgicas e ícones pop -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #000000;
+            color: #FFFFFF;
+            font-family: 'Courier Prime', 'Courier New', monospace;
+            /* Fundo estrelado clássico de páginas antigas */
+            background-image: 
+                radial-gradient(circle, #ffd700 1px, transparent 1px),
+                radial-gradient(circle, #ffffff 1px, transparent 1px);
+            background-size: 40px 40px, 60px 60px;
+            background-position: 0 0, 20px 20px;
+            margin: 0;
+            padding: 20px;
+            cursor: url('https://cur.cursors-4u.net/symbols/sym-1/sym47.cur'), auto;
+        }
+
+        a {
+            color: #FFD700;
+            text-decoration: underline;
+            font-weight: bold;
+        }
+
+        a:hover {
+            color: #000000;
+            background-color: #FFD700;
+            text-decoration: none;
+        }
+
+        /* Moldura estilo tabela pesada dos anos 2000 */
+        .main-container {
+            max-width: 960px;
+            margin: 0 auto;
+            border: 4px ridge #FFD700;
+            background-color: #111111;
+            box-shadow: 0px 0px 20px 5px rgba(255, 215, 0, 0.3);
+            padding: 15px;
+        }
+
+        /* Banner de Cabeçalho Brilhante com Imagem de Fundo do Rodrigo */
+        .header {
+            border: 3px double #FFD700;
+            /* Imagem de cabeçalho personalizada com overlay para contraste */
+            background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), 
+                        url('images (2).jpg') no-repeat center 25%;
+            background-size: cover;
+            text-align: center;
+            padding: 45px 15px;
+            margin-bottom: 15px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: inset 0 0 25px #000;
+        }
+
+        .header h1 {
+            color: #FFD700;
+            font-family: 'VT323', monospace;
+            font-size: 4em;
+            margin: 0 0 10px 0;
+            text-shadow: 4px 4px 0px #000, 0 0 15px #FFD700;
+            letter-spacing: 3px;
+        }
+
+        .header p {
+            color: #ffffff;
+            font-size: 1.1em;
+            margin: 5px 0;
+            text-transform: uppercase;
+            text-shadow: 2px 2px 4px #000;
+        }
+
+        /* AVISO DE RESPEITO DO FÃ-SITE */
+        .disclaimer-badge {
+            background-color: rgba(0, 0, 0, 0.85);
+            border: 1px dashed #FFD700;
+            color: #FFD700;
+            font-size: 0.75em;
+            padding: 8px 12px;
+            margin: 15px auto 0 auto;
+            max-width: 650px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            line-height: 1.4;
+            border-radius: 4px;
+        }
+
+        .blink {
+            animation: blinker 1.2s linear infinite;
+            color: #FFD700;
+            font-weight: bold;
+            text-shadow: 0 0 5px #ffd700;
+        }
+
+        @keyframes blinker {
+            50% { opacity: 0; }
+        }
+
+        /* Letreiro Marquee Antigo */
+        .marquee-box {
+            background-color: #222;
+            border: 2px inset #FFD700;
+            color: #FFD700;
+            padding: 8px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            font-size: 1.1em;
+        }
+
+        /* Layout em colunas clássico */
+        .layout-columns {
+            display: flex;
+            gap: 15px;
+        }
+
+        /* Barra Lateral (Menu & Winamp) */
+        .sidebar {
+            flex: 0 0 240px;
+        }
+
+        /* Área de Conteúdo Principal */
+        .main-content {
+            flex: 1;
+        }
+
+        /* Caixas de Menu e Seções */
+        .web-box {
+            border: 2px solid #888888;
+            background-color: #1a1a1a;
+            padding: 15px;
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .web-box-title {
+            background: linear-gradient(90deg, #FFD700 0%, #b8860b 100%);
+            color: #000000;
+            font-weight: bold;
+            font-size: 1.1em;
+            padding: 6px 10px;
+            margin: -15px -15px 15px -15px;
+            text-transform: uppercase;
+            border-bottom: 2px solid #888888;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Estilo do Menu Lateral */
+        .nav-menu {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .nav-menu li {
+            margin-bottom: 8px;
+            border-bottom: 1px dashed #333;
+            padding-bottom: 4px;
+        }
+
+        .nav-menu li a {
+            display: block;
+            text-decoration: none;
+        }
+
+        .nav-menu li a::before {
+            content: "✦ ";
+            color: #FFD700;
+        }
+
+        /* Simulador de Winamp Clássico */
+        .winamp-player {
+            border: 2px solid #555;
+            background-color: #2d2d2d;
+            font-family: 'VT323', monospace;
+            color: #00FF00;
+            padding: 10px;
+            font-size: 1.4em;
+            border-radius: 4px;
+            margin-bottom: 20px;
+        }
+
+        .winamp-title {
+            background-color: #000080;
+            color: white;
+            font-size: 0.8em;
+            padding: 2px 5px;
+            margin: -10px -10px 10px -10px;
+            text-align: center;
+            font-family: sans-serif;
+            font-weight: bold;
+        }
+
+        .winamp-display {
+            background-color: #000;
+            border: 1px solid #555;
+            padding: 5px;
+            text-align: center;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        .winamp-controls {
+            display: flex;
+            justify-content: space-around;
+            font-size: 0.8em;
+        }
+
+        .winamp-btn {
+            background-color: #444;
+            color: #fff;
+            border: 1px solid #777;
+            padding: 2px 8px;
+            cursor: pointer;
+        }
+
+        .winamp-btn:active {
+            background-color: #111;
+        }
+
+        /* Imagens Estilo Retro com Legenda */
+        .retro-image-block {
+            border: 3px double #FFD700;
+            background-color: #222222;
+            padding: 8px;
+            margin: 15px auto;
+            text-align: center;
+            max-width: 100%;
+        }
+
+        .retro-jpeg {
+            width: 100%;
+            height: auto;
+            max-height: 480px;
+            object-fit: contain;
+            border: 2px inset #ffffff;
+            background-color: #111111;
+        }
+
+        .retro-caption {
+            font-size: 0.8em;
+            color: #FFD700;
+            margin-top: 6px;
+            font-family: 'Courier Prime', monospace;
+            text-transform: uppercase;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .section-badge {
+            display: inline-block;
+            background-color: #333;
+            border: 1px solid #FFD700;
+            padding: 3px 8px;
+            font-size: 0.85em;
+            margin-bottom: 15px;
+            color: #FFD700;
+        }
+
+        /* Formatação de listas e textos */
+        p {
+            line-height: 1.6;
+            margin-top: 0;
+            margin-bottom: 15px;
+            color: #f0f0f0;
+        }
+
+        ul.retro-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        ul.retro-list li {
+            margin-bottom: 12px;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        ul.retro-list li::before {
+            content: "★";
+            color: #FFD700;
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+
+        /* Citações em Destaque */
+        .highlight-quote {
+            border-left: 4px solid #FFD700;
+            background-color: #222;
+            padding: 10px 15px;
+            font-style: italic;
+            margin: 15px 0;
+            color: #FFD700;
+        }
+
+        /* Livro de Visitas Funcional */
+        .guestbook-form input, .guestbook-form textarea {
+            width: 100%;
+            background-color: #000;
+            border: 1px solid #888;
+            color: #FFF;
+            padding: 8px;
+            font-family: inherit;
+            margin-bottom: 10px;
+        }
+
+        .guestbook-form input:focus, .guestbook-form textarea:focus {
+            border-color: #FFD700;
+            outline: none;
+        }
+
+        .guestbook-btn {
+            background-color: #FFD700;
+            color: #000;
+            border: 2px outset #fff;
+            padding: 8px 15px;
+            font-weight: bold;
+            font-family: inherit;
+            cursor: pointer;
+        }
+
+        .guestbook-btn:active {
+            border-style: inset;
+        }
+
+        .guestbook-entries {
+            margin-top: 20px;
+            max-height: 300px;
+            overflow-y: auto;
+            border-top: 2px dashed #444;
+            padding-top: 15px;
+        }
+
+        .guest-post {
+            background-color: #222;
+            border: 1px solid #444;
+            padding: 10px;
+            margin-bottom: 10px;
+            font-size: 0.9em;
+        }
+
+        .guest-post-header {
+            color: #FFD700;
+            border-bottom: 1px dotted #555;
+            padding-bottom: 3px;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        /* CAIXA DE DIÁLOGO DO WINDOWS 2000 */
+        .win-modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.75);
+            z-index: 9999;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .win-modal {
+            background-color: #c0c0c0;
+            border: 3px outset #ffffff;
+            color: #000000;
+            width: 350px;
+            font-family: 'MS Sans Serif', sans-serif;
+            padding: 2px;
+            box-shadow: 3px 3px 10px rgba(0,0,0,0.8);
+        }
+
+        .win-modal-header {
+            background: linear-gradient(90deg, #000080, #1084d0);
+            color: #ffffff;
+            font-weight: bold;
+            padding: 4px 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12px;
+        }
+
+        .win-modal-close {
+            background-color: #c0c0c0;
+            border: 1.5px outset #ffffff;
+            width: 16px;
+            height: 14px;
+            font-size: 9px;
+            font-weight: bold;
+            color: #000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+
+        .win-modal-close:active {
+            border-style: inset;
+        }
+
+        .win-modal-body {
+            padding: 20px 15px;
+            font-size: 13px;
+            text-align: center;
+            background-color: #c0c0c0;
+        }
+
+        .win-modal-footer {
+            background-color: #c0c0c0;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .win-modal-btn {
+            background-color: #c0c0c0;
+            border: 2px outset #ffffff;
+            color: #000;
+            padding: 4px 25px;
+            font-family: inherit;
+            font-size: 12px;
+            cursor: pointer;
+            box-shadow: 1px 1px 1px #000;
+        }
+
+        .win-modal-btn:active {
+            border-style: inset;
+        }
+
+        /* Rodapé com botões de troca de banner vintage */
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 3px double #FFD700;
+            font-size: 0.9em;
+            color: #888;
+        }
+
+        .counter-box {
+            font-family: 'VT323', monospace;
+            background-color: #000;
+            border: 1px solid #FFD700;
+            color: #00FF00;
+            font-size: 1.8em;
+            padding: 2px 10px;
+            letter-spacing: 2px;
+            display: inline-block;
+            margin: 10px 0;
+        }
+
+        .retro-badges img {
+            margin: 5px;
+            border: 1px solid #888;
+        }
+
+        @media (max-width: 768px) {
+            .layout-columns {
+                flex-direction: column;
+            }
+            .sidebar {
+                flex: none;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="main-container">
+
+    <div class="header">
+        <h1>RODRIGO APRESENTADOR</h1>
+        <p>✦ Bem-vindo ao Santuário de Fãs Oficial dele! ✦</p>
+        <p><span class="blink">► NOVIDADE ◄</span> Fique por dentro de todas as eras, novelas e babados!</p>
+        <div class="disclaimer-badge">
+            ⚠️ NOTA IMPORTANTE: Este é um fã-site real! Não temos nenhuma intenção de caçoar ou zombar do Rodrigo, mas sim expressar nosso carinho e admiração de fã por toda a sua arte e trajetória!
+        </div>
+    </div>
+
+    <!-- LETREIRO ROTATIVO MARQUEE -->
+    <div class="marquee-box">
+        <marquee scrollamount="5">★★★ BEM-VINDO! ★★★ CONFIRA OS NOVOS DETALHES DE "USURPADOLL" ★ CONFIRA AS EXCLUSIVAS LASHES BY RODRIGO ★ "O QUE IMPORTA É BRILHAR, AMOR!" ★ DEIXE SEU RECADO NO LIVRO DE VISITAS! ★ CONFIRA O NOVO FILME! ★★★</marquee>
+    </div>
+
+    <div class="layout-columns">
+        
+        <!-- BARRA LATERAL ESQUERDA -->
+        <div class="sidebar">
+            
+            <!-- MENU -->
+            <div class="web-box">
+                <div class="web-box-title">Navegação <span>[x]</span></div>
+                <ul class="nav-menu">
+                    <li><a href="#biografia">História de Vida</a></li>
+                    <li><a href="#corselets">Os Corselets</a></li>
+                    <li><a href="#lashes">Lashes & Exclusiva</a></li>
+                    <li><a href="#gibizinho">O Gibizinho</a></li>
+                    <li><a href="#usurpadoll">Novela Usurpadoll</a></li>
+                    <li><a href="#filme">Filme "Quando a Luz se Apaga"</a></li>
+                    <li><a href="#curiosidades">Gostos & Memes</a></li>
+                    <li><a href="#recados">Deixe seu Recado</a></li>
+                </ul>
+            </div>
+
+            <!-- REDES SOCIAIS OFICIAIS -->
+            <div class="web-box">
+                <div class="web-box-title">Acompanhe Ele! <span>🔗</span></div>
+                <ul class="nav-menu">
+                    <li><a href="https://www.instagram.com/rodrigoapresentador/" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i> Instagram</a></li>
+                    <li><a href="https://www.youtube.com/@rodrigoapresentador" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i> YouTube</a></li>
+                </ul>
+            </div>
+
+            <!-- PLAYER WINAMP RETRÔ (MOCKUP INTERATIVO COM OS NOVOS ÁUDIOS) -->
+            <div class="winamp-player">
+                <div class="winamp-title">WINAMP 2.80 - RODRIGO PLAYER</div>
+                <div class="winamp-display" id="winamp-text">
+                    01. A Festa Vai Começar.mp3
+                </div>
+                <div class="winamp-controls">
+                    <button class="winamp-btn" onclick="playMockTrack('A_Onda_do_Rodrigo.mp3', '01. A Festa Vai Começar.mp3')">■ Play</button>
+                    <button class="winamp-btn" onclick="playMockTrack('O_Sorriso_De_Rodrigo.mp3', '02. Coração Dispara.mp3')">♥ Coração</button>
+                    <button class="winamp-btn" onclick="playMockTrack('Rodrigo_Faz_a_Gente_Feliz.mp3', '03. A Energia Vai Começar.mp3')">⚡ Energia</button>
+                </div>
+            </div>
+
+            <!-- BOX DE STATUS -->
+            <div class="web-box">
+                <div class="web-box-title">Estatísticas <span>★</span></div>
+                <p style="font-size: 0.85em; margin: 0;">
+                    <strong>Foco Atual:</strong> Divulgar Usurpadoll<br>
+                    <strong>Look do Dia:</strong> Corselet Dourado e Cílios Exclusivos<br>
+                    <strong>Acessório:</strong> Gibizinho do lado
+                </p>
+            </div>
+
+        </div>
+
+        <!-- CONTEÚDO PRINCIPAL (DIREITO) -->
+        <div class="main-content">
+
+            <!-- SEÇÃO: BIO -->
+            <div class="web-box" id="biografia">
+                <div class="web-box-title">✦ A Trajetória do Ícone ✦</div>
+                <div class="section-badge">Era: Apresentador</div>
+                
+                <!-- Imagem da Seção 1 (Apresentação) -->
+                <div class="retro-image-block">
+                    <img class="retro-jpeg" src="images (4).jpg" alt="Rodrigo Apresentador" onerror="this.src='https://via.placeholder.com/600x250/111/ffd700?text=rodrigo_apresentador.jpg'">
+                    <div class="retro-caption">rodrigo_apresentador_showtime.jpg</div>
+                </div>
+
+                <p><strong>Rodrigo Pereira</strong> (conhecido carinhosamente como Rodrigo Apresentador) é uma das personas mais marcantes da internet brasileira.</p>
+                <p>Nascido em Santa Catarina, ele conquistou o país inicialmente como o lendário <strong>"Rodrigo Xuxa"</strong>, protagonizando momentos inesquecíveis de devoção à Rainha dos Baixinhos. Mas o verdadeiro talento de Rodrigo sempre foi a transformação e a capacidade de se reinventar.</p>
+                <p>Superando preconceitos e desintoxicando sua imagem do passado de "cover", ele ressurgiu sob os holofotes com a marca de <strong>Apresentador</strong>, trazendo looks ultra trabalhados, cinturas inacreditáveis e muito carisma em seu canal oficial no YouTube.</p>
+            </div>
+
+            <!-- SEÇÃO: CORSELETS -->
+            <div class="web-box" id="corselets">
+                <div class="web-box-title">✦ O Segredo da Cintura: Os Corselets ✦</div>
+                <div class="section-badge">Estilo & Modelação</div>
+                
+                <!-- Imagem da Seção 2 (Corselets) -->
+                <div class="retro-image-block">
+                    <img class="retro-jpeg" src="images (1).jpg" alt="Coleção de Corselets do Rodrigo" onerror="this.src='https://via.placeholder.com/600x250/111/ffd700?text=rodrigo_corselets.jpg'">
+                    <div class="retro-caption">corselet_dourado_luxo_2004.jpg</div>
+                </div>
+
+                <p>Se tem uma marca registrada na estética de Rodrigo Apresentador, são os seus **corselets e espartilhos ultra estruturados**. Ele adotou a prática do <em>tight lacing</em> (treino de cintura) para atingir aquela silhueta clássica de boneca de brinquedo, desafiando a própria anatomia com elegância e muita atitude.</p>
+                <div class="highlight-quote">
+                    "A cintura milimétrica de boneca não é apenas moda, é arte visual e dedicação extrema ao look!"
+                </div>
+                <p>Os modelos variam de pretos brilhantes, prateados futuristas até os icônicos dourados com pedrarias e brocados, sempre combinados com saias volumosas ou calças ajustadas que valorizam as curvas dele.</p>
+            </div>
+
+            <!-- SEÇÃO: LASHES BY RODRIGO -->
+            <div class="web-box" id="lashes">
+                <div class="web-box-title">✦ Lashes by Rodrigo (A Exclusiva) ✦</div>
+                <div class="section-badge">Beleza & Glamour</div>
+                
+                <!-- Imagem da Seção 3 -->
+                <div class="retro-image-block">
+                    <img class="retro-jpeg" src="images (5).jpg" alt="Cílios Dramáticos Exclusiva" onerror="this.src='https://via.placeholder.com/600x250/111/ffd700?text=lashes_exclusiva.jpg'">
+                    <div class="retro-caption">lashes_by_rodrigo_exclusiva.jpg</div>
+                </div>
+
+                <p>Um olhar de boneca precisa de cílios que toquem as estrelas! Rodrigo lançou o conceito das **Lashes by Rodrigo**, a sua icônica linha de cílios postiços dramáticos.</p>
+                <p>O grande destaque do portfólio de beleza dele é o modelo conhecido como <strong>"A Exclusiva"</strong>. Esse cílio não é para discretos: ele possui volume triplo, comprimento extremo e uma curvatura perfeita que realça os olhos dele nos vídeos e apresentações, garantindo o efeito perfeito.</p>
+                <p>Muitos fãs tentam copiar, mas o truque de aplicação e a imponência da <em>Exclusiva</em> só o Rodrigo sabe entregar!</p>
+            </div>
+
+            <!-- SEÇÃO: O GIBIZINHO -->
+            <div class="web-box" id="gibizinho">
+                <div class="web-box-title">✦ O Misterioso & Amado "Gibizinho" ✦</div>
+                <div class="section-badge">Amigos & Lore</div>
+                
+                <!-- Imagem da Seção 4 -->
+                <div class="retro-image-block">
+                    <img class="retro-jpeg" src="images (3).jpg" alt="Gibizinho Desenhos e Revistinhas" onerror="this.src='https://via.placeholder.com/600x250/111/ffd700?text=gibizinho_lore.jpg'">
+                    <div class="retro-caption">gibizinho_vintage_hq.jpg</div>
+                </div>
+
+                <p>Se você acompanha as transmissões do Rodrigo, com certeza já ouviu falar do **Gibizinho**! Esse apelido fofo faz parte da internet, mas se tornou uma verdadeira lenda urbana.</p>
+                <p>Os fãs irritam muito ele sobre a possível existência de um gibizinho físico ou de uma publicação secreta. Isso se tornou um grande mistério que o Rodrigo faz questão de esconder e ele simplesmente não gosta de tocar no assunto, desviando das perguntas nas lives e mantendo o segredo muito bem guardado.</p>
+            </div>
+
+            <!-- SEÇÃO: NOVELA USURPADOLL -->
+            <div class="web-box" id="usurpadoll">
+                <div class="web-box-title">✦ Nova Novela: Usurpadoll ✦</div>
+                <div class="section-badge">Estreia de Peso!</div>
+                
+                <!-- Imagem da Seção 5 -->
+                <div class="retro-image-block">
+                    <img class="retro-jpeg" src="images (6).jpg" alt="Teatro e Drama das Gêmeas" onerror="this.src='https://via.placeholder.com/600x250/111/ffd700?text=novela_usurpadoll.jpg'">
+                    <div class="retro-caption">usurpadoll_drama_promocional.jpg</div>
+                </div>
+
+                <p>Prepare o seu coração para o maior drama televisivo da era da internet! Estreou a aguardada novela paródia **"USURPADOLL"**!</p>
+                <p>Estrelando Rodrigo Apresentador em dose dupla, a obra é uma homenagem e paródia genial do clássico mexicano "A Usurpadora". Na trama, acompanhamos o conflito dramático de duas irmãs gêmeas idênticas no visual, mas opostas na alma:</p>
+                <ul class="retro-list">
+                    <li><strong>A Boneca Boa:</strong> Doce, humilde, usa maquiagens suaves e sofre com as injustiças da vida.</li>
+                    <li><strong>A Boneca Má (Usurpadora):</strong> Fria, calculista, usa corselets pretos de couro, a "Exclusiva" nos cílios e quer roubar a fortuna e o império do Rodrigo.</li>
+                </ul>
+                <p>Com atuações teatrais, diálogos afiados e muito suspense, cada episódio de *Usurpadoll* é uma obra-prima do entertainment alternativo.</p>
+            </div>
+
+            <!-- SEÇÃO: O FILME (QUANDO A LUZ SE APAGA) -->
+            <div class="web-box" id="filme">
+                <div class="web-box-title">✦ Novo Filme: Quando a Luz se Apaga ✦</div>
+                <div class="section-badge">Meta: Rumo aos 100 Mil Inscritos!</div>
+
+                <!-- Imagem da Seção Especial do Filme -->
+                <div class="retro-image-block">
+                    <img class="retro-jpeg" src="images (8).jpg" alt="Poster do filme Quando a Luz se Apaga" onerror="this.src='https://via.placeholder.com/600x250/111/ffd700?text=quando_a_luz_se_apaga.jpg'">
+                    <div class="retro-caption">quando_a_luz_se_apaga.jpg</div>
+                </div>
+
+                <p>O mistério está prestes a ser desvendado! Rodrigo está preparando uma produção cinematográfica exclusiva: o filme <strong>"Quando a Luz se Apaga"</strong>!</p>
+                <p><strong>A Regra de Ouro:</strong> Este projeto é super guardado e <strong>só será liberado para o público quando o canal oficial do Rodrigo no YouTube alcançar a histórica marca de 100 mil inscritos!</strong></p>
+                
+                <div class="highlight-quote" style="text-align: center; border-left: none; border-top: 2px solid #FFD700; border-bottom: 2px solid #FFD700;">
+                    <span class="blink">📢 CLIQUE ABAIXO E AJUDE ELE A CHEGAR EM 100K!</span><br>
+                    <a href="https://www.youtube.com/@rodrigoapresentador?sub_confirmation=1" target="_blank" class="guestbook-btn" style="display: inline-block; margin-top: 12px; text-decoration: none;">✔ INSCREVER-SE NO YOUTUBE ★</a>
+                </div>
+
+                <p style="margin-top: 15px;">Para aumentar a ansiedade e sentir toda a atmosfera de suspense de "Quando a Luz se Apaga", assista agora ao trailer oficial oficializado na playlist especial do Rodrigo:</p>
+                
+                <div style="text-align: center; margin: 15px 0;">
+                    <a href="https://youtube.com/playlist?list=PLiTOo_wn7s-2-DxhLKb5keqUGWCIoI5Lx&si=Jn3-qk8ngWEh_wEY" target="_blank" class="guestbook-btn" style="text-decoration: none; padding: 10px 18px; border: 2px outset #FFD700; background-color: #333; color: #FFD700;">
+                        🎬 ASSISTIR AO TRAILER OFICIAL (PLAYLIST) ➜
+                    </a>
+                </div>
+            </div>
+
+            <!-- SEÇÃO: CURIOSIDADES -->
+            <div class="web-box" id="curiosidades">
+                <div class="web-box-title">✦ Gostos, Memes & Fatos Rápidos ✦</div>
+                <div class="section-badge">Mídia e Sucesso</div>
+
+                <!-- Imagem da Seção 6 -->
+                <div class="retro-image-block">
+                    <img class="retro-jpeg" src="images (7).jpg" alt="Computador Antigo Internet Brasil" onerror="this.src='https://via.placeholder.com/600x250/111/ffd700?text=memes_internet.jpg'">
+                    <div class="retro-caption">rodrigo_na_tv_vintage.jpg</div>
+                </div>
+
+                <ul class="retro-list">
+                    <li><strong>Gostos Musicais:</strong> Tem grande admiração pela TV nacional clássica, sendo muito fã de artistas consolidados como a **Mara Maravilha**, além de amar as trilhas sonoras dramáticas de novelas latinas.</li>
+                    <li><strong>Meme Eterno:</strong> O vídeo chorando ao som de "Doce Mel" ainda é considerado patrimônio histórico do YouTube Brasil.</li>
+                    <li><strong>O Lema Dele:</strong> "O show não pode parar!" - Uma frase que define perfeitamente sua resiliência na mídia brasileira.</li>
+                </ul>
+            </div>
+
+            <!-- SEÇÃO: LIVRO DE VISITAS INTERATIVO (GUESTBOOK) -->
+            <div class="web-box" id="recados">
+                <div class="web-box-title">✍ Deixe seu Recado no Fã-Clube! ✍</div>
+                <p>Escreva uma mensagem de apoio para o Rodrigo Apresentador! As mensagens ficam salvas localmente no seu computador!</p>
+                
+                <form class="guestbook-form" id="guestbookForm">
+                    <input type="text" id="guestName" placeholder="Seu Nome / Nickname" required>
+                    <textarea id="guestMsg" rows="3" placeholder="Escreva seu recado com muito amor de fã..." required></textarea>
+                    <button type="submit" class="guestbook-btn">✔ ENVIAR RECADO ★</button>
+                </form>
+
+                <div class="guestbook-entries" id="guestbookEntries">
+                    <!-- Entradas de demonstração originais -->
+                    <div class="guest-post">
+                        <div class="guest-post-header">★ Paulinha_Fan (24/06/2026)</div>
+                        <div class="guest-post-body">Rodrigo, eu to amando a novela Usurpadoll!!! Você de vilã com aquele corselet preto está impecável! Te amo!!!</div>
+                    </div>
+                    <div class="guest-post">
+                        <div class="guest-post-header">★ Gibizinho_Fan (23/06/2026)</div>
+                        <div class="guest-post-body">Comprei a minha "Exclusiva" e agora só ando de cílios postiços piscando! Muito orgulho de você!</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- RODAPÉ RETRÔ COMPLETO -->
+    <div class="footer">
+        <p>Este site é um projeto feito por fãs e para fãs, sem fins lucrativos.</p>
+        <p><strong>REQUISITOS VINTAGE:</strong></p>
+        <p>Recomendado usar resolução 800x600 ou superior. Compatível com Netscape Gold e IE 5.0.</p>
+        
+        <p>Você é o visitante número:</p>
+        <div class="counter-box" id="visitorCounter">000492</div>
+        
+        <!-- Banners clássicos antigos para trocar com outros sites de fã -->
+        <div class="retro-badges">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Netscape_Now%21.png" alt="Netscape Now" height="31">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Internet_explorer_4_logo.png" alt="Internet Explorer" height="31">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Get_Adobe_Acrobat_Reader_badge.gif" alt="Acrobat Reader" height="31">
+        </div>
+        <p style="font-size: 0.8em; margin-top: 15px;">© 2026 RODRIGO APRESENTADOR FAN CLUB PORTAL. TODOS OS DIREITOS DOS MEMES RESERVADOS AO UNIVERSO.</p>
+    </div>
+
+</div>
+
+<!-- CAIXA DE DIÁLOGO DO WINDOWS 2000 -->
+<div class="win-modal-overlay" id="winModalOverlay">
+    <div class="win-modal">
+        <div class="win-modal-header">
+            <span id="winModalTitle">Mensagem do Sistema</span>
+            <div class="win-modal-close" onclick="closeRetroModal()">X</div>
+        </div>
+        <div class="win-modal-body" id="winModalBody">
+            Seu conteúdo aqui...
+        </div>
+        <div class="win-modal-footer">
+            <button class="win-modal-btn" onclick="closeRetroModal()">OK</button>
+        </div>
+    </div>
+</div>
+
+<!-- JAVASCRIPT PARA TORNAR O SITE INTERATIVO -->
+<script>
+    // Sistema de Dialogo Windows 2000
+    const modalOverlay = document.getElementById('winModalOverlay');
+    const modalTitle = document.getElementById('winModalTitle');
+    const modalBody = document.getElementById('winModalBody');
+
+    function showRetroModal(title, text) {
+        modalTitle.innerText = title;
+        modalBody.innerText = text;
+        modalOverlay.style.display = 'flex';
+    }
+
+    function closeRetroModal() {
+        modalOverlay.style.display = 'none';
+    }
+
+    // Sintetizador de áudio real usando Web Audio API para tocar um som retrô chiptune sem precisar baixar arquivos!
+    let audioCtx = null;
+    let synthTimeout = null;
+    let currentOscillators = [];
+    let currentRealAudio = null; // Guarda o elemento de áudio real em reprodução
+
+    function stopSynth() {
+        currentOscillators.forEach(osc => { try { osc.stop(); } catch(e){} });
+        currentOscillators = [];
+        if (synthTimeout) {
+            clearTimeout(synthTimeout);
+            synthTimeout = null;
+        }
+        if (currentRealAudio) {
+            currentRealAudio.pause();
+            currentRealAudio.currentTime = 0;
+        }
+    }
+
+    function playRetroSynth(melodyType) {
+        stopSynth();
+        
+        if (!audioCtx) {
+            audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        }
+        
+        if (audioCtx.state === 'suspended') {
+            audioCtx.resume();
+        }
+
+        let notes = [];
+        
+        if (melodyType === 'festa') {
+            // Melodia alegre e saltitante para "A Festa Vai Começar"
+            notes = [
+                { f: 523, d: 150 }, { f: 587, d: 150 }, { f: 659, d: 300 }, 
+                { f: 659, d: 150 }, { f: 698, d: 150 }, { f: 783, d: 300 },
+                { f: 880, d: 150 }, { f: 783, d: 150 }, { f: 698, d: 150 }, { f: 659, d: 150 },
+                { f: 587, d: 300 }, { f: 523, d: 450 }
+            ];
+        } else if (melodyType === 'coracao') {
+            // Melodia emocionante e acelerada para "Coração Dispara"
+            notes = [
+                { f: 440, d: 250 }, { f: 494, d: 250 }, { f: 523, d: 250 },
+                { f: 587, d: 250 }, { f: 659, d: 500 }, { f: 587, d: 250 },
+                { f: 659, d: 250 }, { f: 698, d: 250 }, { f: 783, d: 500 }
+            ];
+        } else if (melodyType === 'energia') {
+            // Sintetizador energético e eletrônico para "A Energia Vai Começar"
+            notes = [
+                { f: 587, d: 100 }, { f: 587, d: 100 }, { f: 698, d: 200 }, 
+                { f: 587, d: 100 }, { f: 783, d: 200 }, { f: 587, d: 100 },
+                { f: 880, d: 300 }, { f: 1046, d: 400 }
+            ];
+        } else {
+            notes = [
+                { f: 587, d: 120 }, { f: 698, d: 120 }, { f: 880, d: 120 }, { f: 1046, d: 250 }
+            ];
+        }
+
+        let timeOffset = 0;
+        notes.forEach(note => {
+            synthTimeout = setTimeout(() => {
+                const osc = audioCtx.createOscillator();
+                const gainNode = audioCtx.createGain();
+                
+                osc.type = 'sawtooth'; // Tom eletrônico mais brilhante e anos 2000
+                osc.frequency.setValueAtTime(note.f, audioCtx.currentTime);
+                
+                gainNode.gain.setValueAtTime(0.05, audioCtx.currentTime);
+                gainNode.gain.exponentialRampToValueAtTime(0.005, audioCtx.currentTime + (note.d / 1000));
+                
+                osc.connect(gainNode);
+                gainNode.connect(audioCtx.destination);
+                
+                osc.start();
+                currentOscillators.push(osc);
+                
+                setTimeout(() => {
+                    try { osc.stop(); } catch(e){}
+                }, note.d);
+            }, timeOffset);
+            timeOffset += note.d + 30;
+        });
+    }
+
+    // Sistema Dinâmico do Winamp retrô com suporte a arquivos de áudio reais da mesma pasta
+    function playMockTrack(fileUrl, trackTitle) {
+        stopSynth();
+        document.getElementById('winamp-text').innerText = "Playing: " + trackTitle;
+
+        // Tentamos carregar e reproduzir o áudio real fornecido por você na pasta
+        const audio = new Audio(fileUrl);
+        currentRealAudio = audio;
+        
+        audio.play().then(() => {
+            // Se o navegador aceitou e achou o arquivo de áudio real local na pasta:
+            showRetroModal(
+                "Winamp 2.80 - Tocando!", 
+                "Tocando seu arquivo de áudio real do Rodrigo:\n" + trackTitle + " 🎵"
+            );
+        }).catch(err => {
+            // Caso o arquivo de áudio não esteja na pasta ainda, ele usa o som sintetizado de reserva!
+            console.log("Arquivo real de áudio não encontrado na pasta ou não carregado. Tocando sintetizador de reserva.");
+            
+            let melodyType = 'festa';
+            if (fileUrl.includes('O_Sorriso_De_Rodrigo') || fileUrl.includes('coracao')) melodyType = 'coracao';
+            if (fileUrl.includes('Rodrigo_Faz_a_Gente_Feliz') || fileUrl.includes('energia')) melodyType = 'energia';
+            
+            playRetroSynth(melodyType);
+            
+            showRetroModal(
+                "Winamp 2.80 - Tocando!", 
+                "Tocando agora no fã-clube:\n" + trackTitle + " 🎵\n\n(Como o arquivo '" + fileUrl + "' não foi encontrado na sua pasta ainda, iniciamos a versão sintetizada em tempo real!)"
+            );
+        });
+    }
+
+    // Gerador de número de visitante retrô realista
+    let baseCount = localStorage.getItem('fansite_views') || 492;
+    baseCount = parseInt(baseCount) + 1;
+    localStorage.setItem('fansite_views', baseCount);
+    // Formata com zeros à esquerda
+    let formatted = String(baseCount).padStart(6, '0');
+    document.getElementById('visitorCounter').innerText = formatted;
+
+    // Gerador e persistência do Livro de Visitas (Guestbook)
+    const guestForm = document.getElementById('guestbookForm');
+    const guestEntries = document.getElementById('guestbookEntries');
+
+    function loadMessages() {
+        const savedMsgs = JSON.parse(localStorage.getItem('rodrigo_guestbook_msgs')) || [];
+        if (savedMsgs.length > 0) {
+            guestEntries.innerHTML = '';
+            savedMsgs.forEach(msg => {
+                appendMessageToDOM(msg.name, msg.date, msg.text);
+            });
+        }
+    }
+
+    function appendMessageToDOM(name, date, text) {
+        const div = document.createElement('div');
+        div.className = 'guest-post';
+        div.innerHTML = `
+            <div class="guest-post-header">★ ${escapeHTML(name)} (${date})</div>
+            <div class="guest-post-body">${escapeHTML(text)}</div>
+        `;
+        guestEntries.insertBefore(div, guestEntries.firstChild);
+    }
+
+    function escapeHTML(str) {
+        return str.replace(/[&<>'"]/g, 
+            tag => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[tag] || tag)
+        );
+    }
+
+    guestForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const nameInput = document.getElementById('guestName');
+        const msgInput = document.getElementById('guestMsg');
+        
+        const now = new Date();
+        const formattedDate = now.toLocaleDateString('pt-BR');
+
+        appendMessageToDOM(nameInput.value, formattedDate, msgInput.value);
+
+        const savedMsgs = JSON.parse(localStorage.getItem('rodrigo_guestbook_msgs')) || [];
+        savedMsgs.push({
+            name: nameInput.value,
+            date: formattedDate,
+            text: msgInput.value
+        });
+        localStorage.setItem('rodrigo_guestbook_msgs', JSON.stringify(savedMsgs));
+
+        const savedName = nameInput.value;
+        nameInput.value = '';
+        msgInput.value = '';
+        
+        showRetroModal("Mural de Recados", "Obrigado, " + savedName + "!\nSua mensagem foi postada com sucesso no mural de fãs! ★ O Rodrigo Show agradece seu apoio!");
+    });
+
+    loadMessages();
+</script>
+
+</body>
+</html>
